@@ -70,18 +70,35 @@ export const SERVICES = [
   },
 ];
 
-export const OPEN_SLOTS = [
+export const LIVE_PROJECTS = [
   {
-    num: '02',
-    title: 'REAL ESTATE REEL',
-    status: 'COMING SOON',
-    active: true,
+    id: 'podcast-reel',
+    badge: 'REAL SAMPLE',
+    title: 'PODCAST REEL EDIT',
+    format: 'Vertical 9:16',
+    category: 'PODCAST / SHORT-FORM CONTENT',
+    description:
+      'A short-form podcast edit featuring animated captions, highlighted keywords and engaging visual presentation.',
+    videoSrc: '/videos/Project_1_Final.mp4#t=0.5',
   },
+  {
+    id: 'real-estate-reel',
+    badge: 'NEW EDIT',
+    title: 'REAL ESTATE REEL',
+    format: 'Vertical 9:16',
+    category: 'REAL ESTATE / SHORT-FORM CONTENT',
+    description:
+      'A high-retention real estate talking-head reel featuring dynamic typography, B-roll overlays, motion callouts and crisp pacing.',
+    videoSrc: '/videos/Timeline%201.mp4#t=0.5',
+  },
+];
+
+export const OPEN_SLOTS = [
   {
     num: '03',
     title: 'CINEMATIC EDIT',
-    status: 'ADD PROJECT',
-    active: false,
+    status: 'COMING SOON',
+    active: true,
   },
   {
     num: '04',
